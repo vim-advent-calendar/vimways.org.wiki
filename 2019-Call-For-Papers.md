@@ -29,10 +29,14 @@ The CFP opens on May 1 2019 and closes on October 31 2019.
 Your post exists as a directory under `content/2019/`:
 
     content/
-      L 2019/
-          L my-cool-article-about-macros/
-              L assets/
-              L index.md
+      │
+      └─ 2019/
+          │
+          └─ my-cool-article-about-macros/
+              │
+              ├─ assets/
+              │
+              └─ index.md
 
 * Whatever you do must be done in that directory and that directory alone.
 
@@ -80,7 +84,7 @@ The default script tag provided by asciicasts looks like this:
 
     <script id="asciicast-117813" src="https://asciinema.org/a/117813.js" async></script>
 
-To make sure it works correctly on most devices, you will have to add a `data-size` attribute to adjust the font size:
+To make sure it works correctly across devices, you will have to add a `data-size` attribute to adjust the font size:
 
 ```diff
 - <script id="asciicast-117813" src="https://asciinema.org/a/117813.js" async></script>
