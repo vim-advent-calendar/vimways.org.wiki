@@ -64,23 +64,29 @@ Your post exists as a directory under `content/2019/`:
 
 * Hard-wrapped Markdown is nice to the eyes but hard to diff correctly. Please use soft-wrapping.
 
-### Assets
+### Images
 
-xoxoxoxoxoxo
+* Images are displayed within a 666px-wide column so you should make sure your screenshots and diagrams are readable at that size.
 
-### Embeds
+* Avoid unnecessary visual pollution. If you are showing the effect of a custom refactoring macro, for example, your colorscheme, your terminal multiplexer, your fancy statusline, and all your plugins are irrelevant so don't show them.
 
-#### Screencasts
+* Be considerate of your readers' bandwidth, optimize your images for use on the web.
 
-xoxoxoxoxoxo
+### Videos
 
-#### Asciicasts
+xoxoxoxo
 
-The default script tag provided by asciicasts looks like this:
+### Audio
+
+xoxoxoxo
+
+### Asciicasts
+
+The default script tag provided by [asciinema][asciinema] looks like this:
 
     <script id="asciicast-117813" src="https://asciinema.org/a/117813.js" async></script>
 
-To make sure it works correctly across devices, you will have to add a `data-size` attribute to adjust the font size:
+To make sure your asciicast works correctly across devices, you will have to add a very specific `data-size` attribute to adjust the font size:
 
 ```diff
 - <script id="asciicast-117813" src="https://asciinema.org/a/117813.js" async></script>
@@ -91,3 +97,4 @@ To make sure it works correctly across devices, you will have to add a `data-siz
 [md-ext]: https://github.com/russross/blackfriday/wiki/Extensions
 [vimways-repo]: https://github.com/vim-advent-calendar/vimways.org
 [vimways-pulls]: https://github.com/vim-advent-calendar/vimways.org/pulls
+[asciinema]: https://asciinema.org/
