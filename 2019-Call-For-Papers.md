@@ -29,13 +29,9 @@ The CFP opens on May 1 2019 and closes on October 31 2019.
 Your post exists as a directory under `content/2019/`:
 
     content/
-      │
       └─ 2019/
-          │
           └─ my-cool-article-about-macros/
-              │
               ├─ assets/
-              │
               └─ index.md
 
 * Whatever you do must be done in that directory and that directory alone.
