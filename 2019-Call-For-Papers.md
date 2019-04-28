@@ -2,13 +2,22 @@ With 2019 well under way, it's about time to open this year's Call For Papers.
 
 ## Our goal
 
-xoxoxox
+Our mission with Vimways is to publish one high quality article on Vim every day from December 1 to December 24. 
 
 ## What to contribute?
 
-You can contribute articles, screencasts, comic strips, tutorials, feedback from past experience, etc. as long as it satisfies the following ACs:
+You can submit articles, screencasts, comic strips, tutorials, feedback from past experience, etc. as long as it satisfies the following criteria:
 
-* xoxoxoxo
+* Your submission must be wholly or partially created by you. If it's a group effort, make sure:
+
+  * the others are OK with their work being published on Vimways,
+  * proper attributions are made.
+
+* Your submission must be primarily about Vim, Elvis, Vi, Ex, or Ed. Other editors, IDEs, and tools can be mentioned *in relation with one of the editors listed above* but they can't be the main focus of your submission. For example, talking about Tmux/Vim integration is perfectly fine but talking exclusively about Tmux is not. Similarly, you can talk at length about the hardships of switching from `$EDITOR` to Vim but we are not interested in hearing about how to replicate Vim features in `$EDITOR`.
+
+* Your submission must use English as its primary language. If you are not a native speaker, do your best and we will help you make it perfect.
+
+* etc.
 
 ## When to contribute?
 
@@ -68,33 +77,11 @@ Your post exists as a directory under `content/2019/`:
 
 * Images are displayed within a 666px-wide column so you should make sure your screenshots and diagrams are readable at that size.
 
-* Avoid unnecessary visual pollution. If you are showing the effect of a custom refactoring macro, for example, your colorscheme, your terminal multiplexer, your fancy statusline, and all your plugins are irrelevant so don't show them.
+* Avoid unnecessary visual pollution. If you are showing the effect of a custom refactoring macro, for example, your colorscheme, your terminal multiplexer, your fancy statusline, and all your plugins are irrelevant so they have nothing to do here.
 
 * Be considerate of your readers' bandwidth, optimize your images for use on the web.
-
-### Videos
-
-xoxoxoxo
-
-### Audio
-
-xoxoxoxo
-
-### Asciicasts
-
-The default script tag provided by [asciinema][asciinema] looks like this:
-
-    <script id="asciicast-117813" src="https://asciinema.org/a/117813.js" async></script>
-
-To make sure your asciicast works correctly across devices, you will have to add a very specific `data-size` attribute to adjust the font size:
-
-```diff
-- <script id="asciicast-117813" src="https://asciinema.org/a/117813.js" async></script>
-+ <script id="asciicast-117813" src="https://asciinema.org/a/117813.js" data-size="1.3vw" async></script>
-```
 
 [md-ref]: https://commonmark.org/
 [md-ext]: https://github.com/russross/blackfriday/wiki/Extensions
 [vimways-repo]: https://github.com/vim-advent-calendar/vimways.org
 [vimways-pulls]: https://github.com/vim-advent-calendar/vimways.org/pulls
-[asciinema]: https://asciinema.org/
