@@ -2,11 +2,11 @@ With 2019 well under way, it's about time to open this year's Call For Papers.
 
 ## Our mission
 
-Our mission with Vimways is to significantly increase the general quality of Vim-related content available on the Web. To do that, we intend to publish one high quality article on Vim every day from December 1 to December 24. Among other issues, [the first edition][first-edition] suffered from a short submission window that was too close to the publication period. We hope this year's CFP to be smoother.
+Our mission with Vimways is to significantly increase the general quality of Vim-related content available on the Web. To do that, we intend to publish one high quality article on Vim every day from December 1 to December 24.
 
 ## What to contribute?
 
-You can submit articles, screencasts, comic strips, tutorials, feedback from past experience, etc. as long as it satisfies the following criteria:
+You can submit articles, screencasts, tutorials, feedback from past experience, etc. as long as they satisfy the following criteria:
 
 * Your submission must be wholly or partially created by you. If it's a group effort, make sure:
 
@@ -19,7 +19,7 @@ You can submit articles, screencasts, comic strips, tutorials, feedback from pas
 
 ### Guidelines
 
-Content-wise, here is a quick and dirty list of writing prompts (that mostly tell about my own interests, not an exhaustive or prescriptive list by any means):
+Content-wise, here is a quick and dirty list of writing prompts (that mostly tell about the curator's own interests, not an exhaustive or prescriptive list by any means):
 
 * best practices for your setup,
 * make your setup truly cross-platform,
@@ -50,7 +50,7 @@ and another list of things we don't want unless they improve *a lot* on their re
 
 For more inspiration, take a look at [the first edition][first-edition].
 
-Length-wise, anything above 1,500 words is fine but, as hinted above, an asciicast or a comic-strip are OK.
+Length-wise, anything above 1,500 words is fine.
 
 Quality-wise, the more you know your stuff the better, but we will certainly take a critical look at your production. Don't apply if you can't handle that kind of pressure.
 
@@ -58,7 +58,10 @@ ROI-wise, there's no personal gain to make from any of that unless you count onl
 
 ## When to contribute?
 
-The CFP opens on May 1 2019 and closes on October 31 2019.
+Among other issues, [the first edition][first-edition] suffered from a short submission window that was too close to the publication period. We hope this year's CFP to be smoother:
+
+* Opening date: May 1 2019.
+* Closing date: October 31 2019.
 
 ## How to contribute?
 
@@ -90,7 +93,7 @@ Your post exists as a directory under `content/2019/`:
 
 * Refer to [this document][md-ref] and [this one][md-ext] if your Markdown-fu is rusty.
 
-* Hard-wrapped Markdown is nice to the eyes but hard to diff correctly. Please use soft-wrapping.
+* Hard-wrapped Markdown is nice to the eyes but hard to diff correctly and thus not very PR-friendly. Please use soft-wrapping.
 
 
 [md-ref]: https://commonmark.org/
