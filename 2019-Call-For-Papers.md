@@ -54,7 +54,7 @@ Length-wise, anything above 1,500 words is fine.
 
 Quality-wise, the more you know your stuff the better, but we will certainly take a critical look at your production. Don't apply if you can't handle that kind of pressure.
 
-ROI-wise, there's no personal gain to make from any of that unless you count online reputation as personal gain: no ad money to share, no cocaine, no bitches, no place in heaven. If there's anything to gain from that effort it would be a better average quality of Vim content available to new users.
+ROI-wise, there's no personal gain to make from any of that unless you count online reputation as personal gain: no ad renevue, currency, or assets will be involved. If there's anything to gain from that effort it would be a better average quality of Vim content available to new users.
 
 ## When to contribute?
 
