@@ -13,13 +13,13 @@ You can submit articles, screencasts, tutorials, feedback from past experience, 
   * the others are OK with their work being published on Vimways,
   * proper attributions are made.
 
-* Your submission must be primarily about Vim or its "ancestors": Elvis, Vi, Ex, or Ed. Other editors, IDEs, and tools can be mentioned *in relation with one of the editors listed above* but they can't be the main focus of your submission. For example, talking about Tmux/Vim integration is perfectly fine but talking exclusively about Tmux is not and talking mainly about Tmux is dubious at best. Similarly, you can talk at length about the hardships of switching from `$EDITOR` to Vim but we are not interested in hearing about how to replicate Vim features in `$EDITOR`.
+* Your submission must be primarily about Vim or its "ancestors": Elvis, Vi, Ex, or Ed. Other editors, IDEs, and tools can be mentioned *in relation with one of the editors listed above* but they can't be the main focus of your submission. For example, talking about Tmux/Vim integration is perfectly fine, but talking exclusively about Tmux is not and talking mainly about Tmux is dubious at best. Similarly, you can talk at length about the hardships of switching from `$EDITOR` to Vim but we are not interested in hearing about how to replicate Vim features in `$EDITOR`.
 
 * Your submission must be written or spoken primarily in English. If you are not a native speaker, do your best and we will help you make it perfect.
 
 ### Guidelines
 
-Content-wise, here is a quick and dirty list of writing prompts (that mostly tell about the curator's own interests, not an exhaustive or prescriptive list by any means):
+Content-wise, here is a quick and dirty list of writing prompts (that mostly tell about the main curator's own interests, not an exhaustive or prescriptive list by any means):
 
 * best practices for your setup,
 * make your setup truly cross-platform,
@@ -54,7 +54,7 @@ Length-wise, anything above 1,500 words is fine.
 
 Quality-wise, the more you know your stuff the better, but we will certainly take a critical look at your production. Don't apply if you can't handle that kind of pressure.
 
-ROI-wise, there's no personal gain to make from any of that unless you count online reputation as personal gain: no ad renevue, currency, or assets will be involved. If there's anything to gain from that effort it would be a better average quality of Vim content available to new users.
+ROI-wise, there's no personal gain to make from any of that unless you count online reputation as personal gain: no ad revenue, currency, or assets will be involved. If there's anything to gain from that effort it would be a better average quality of Vim content available to new users.
 
 ## When to contribute?
 
@@ -95,9 +95,13 @@ Your post exists as a directory under `content/2019/`:
 
 * Hard-wrapped Markdown is nice to the eyes but hard to diff correctly and thus not very PR-friendly. Please use soft-wrapping.
 
+* If embedding an asciicast from [asciinema.org][asciinema], make sure it is properly associated with your account. If it's not [they will archive it after seven days][asciinema-archival], which will hurt you and Vimways readers.
+
 
 [md-ref]: https://commonmark.org/
 [md-ext]: https://github.com/russross/blackfriday/wiki/Extensions
 [vimways-repo]: https://github.com/vim-advent-calendar/vimways.org
 [vimways-pulls]: https://github.com/vim-advent-calendar/vimways.org/pulls
 [first-edition]: https://vimways.org/2018/
+[asciinema]: https://asciinema.org/
+[asciinema-archival]: https://blog.asciinema.org/post/archival/
